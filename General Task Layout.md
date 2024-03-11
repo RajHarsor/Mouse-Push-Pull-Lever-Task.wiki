@@ -58,6 +58,12 @@ For the Visual Cortex Task, the following parts are also needed (in addition to 
 - Additional CF038 bases
 - Additional Posts (Various sizes)
 
+### Actually Building
+
+Truthfully, the best way to build the structure of a box is to look at an example. No picture I put on here will likely do it justice for all the angles and sides a picture can capture.
+
+If you're trying to build a visual cortex + sound cue evoked task box, a good example would be Box "Bonn-6" in the lab. If you're trying to build a sound cue evoked task box, a good example would be Box "Rio-5" in the lab.
+
 ## Building the Circuit
 
 Building the circuit for the behavioral paradigm is likely the first step someone wants to do when making a new box. It's time consuming and requires a lot of attention to detail, but it's not difficult. The circuit is built on a breadboard and is composed of a few main components:
