@@ -58,6 +58,30 @@ For the Visual Cortex Task, the following parts are also needed (in addition to 
 - Additional CF038 bases
 - Additional Posts (Various sizes)
 
+### 3D Printed Parts
+
+The structure of the box also requires 3D printed parts. Please print them using the printer that we have in the lab.
+
+In order to print these parts there is some pre-requisite software that needs to be installed. These are:
+
+| Software Name              | Download Link                                                                      | Steps                                                                                                                                                                                                                                                                                                     |
+|----------------------------|------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| PrusaSlicer                | https://www.prusa3d.com/prusaslicer/                                               | 1. Go to the link and download the software using the correct installer  2. Once downloaded, open the program  3. Open up your STL files here to slice them and export them as GCODE files for 3D printing  4. The GCODE file goes onto an SD card which is then plugged into the 3D printer for printing |
+| AutoDesk Fusion (*Optional*) | https://www.autodesk.com/products/fusion-360/overview?term=1-YEAR&tab=subscription | Please note this is only if you want to edit the files before printing them. It is highly recommended you sign up for the student/teacher package as you will get full access to the software for free                                                                                                    ||
+
+The 3D printed parts are as follows:
+
+| Part                          | STL File                                                                                                                                                                         | .f3d File (if available)                                                                                                                                            |
+|-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Joystick Reel Holder          | https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/blob/bbcb10513eae218043d85fe48a557b76bcecce2b/3D%20Print%20Files/JoystickReelHolder.stl                                  |                                                                                                                                                                     |
+| Long Mouse Tube (Deprecated)  | https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/blob/bbcb10513eae218043d85fe48a557b76bcecce2b/3D%20Print%20Files/Long%20mouse%20tube%20with%20open%20top%20-%20left.stl  |                                                                                                                                                                     |
+| Short Mouse Tube (Deprecated) | https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/blob/bbcb10513eae218043d85fe48a557b76bcecce2b/3D%20Print%20Files/Short%20mouse%20tube%20with%20open%20top%20-%20left.stl |                                                                                                                                                                     |
+| Stick V1 (Deprecated)         | https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/blob/bbcb10513eae218043d85fe48a557b76bcecce2b/3D%20Print%20Files/Stick.stl                                               |                                                                                                                                                                     |
+| Stick V2                      | https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/blob/bbcb10513eae218043d85fe48a557b76bcecce2b/3D%20Print%20Files/LeverNew.stl                                            | https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/blob/bbcb10513eae218043d85fe48a557b76bcecce2b/3D%20Print%20Files/LeverNew.f3d                               |
+| Stick Holder                  | https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/blob/bbcb10513eae218043d85fe48a557b76bcecce2b/3D%20Print%20Files/Stick%20holder.stl                                      |                                                                                                                                                                     |
+| Treedix LED Array Holder      | https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/blob/5971dd86bef288e2df34ac54b1b0d91e2e077050/3D%20Print%20Files/Treedix%20Light%20Matrix%20Holder%20v2.stl              | https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/blob/5971dd86bef288e2df34ac54b1b0d91e2e077050/3D%20Print%20Files/Treedix%20Light%20Matrix%20Holder%20v2.f3d |
+| Mouse Cup Design              | https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/blob/5971dd86bef288e2df34ac54b1b0d91e2e077050/3D%20Print%20Files/MouseHolderCup.stl                                      | https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/blob/5971dd86bef288e2df34ac54b1b0d91e2e077050/3D%20Print%20Files/MouseHolderCup.f3d                         |
+
 ### Actually Building
 
 Truthfully, the best way to build the structure of a box is to look at an example. No picture I put on here will likely do it justice for all the angles and sides a picture can capture.
