@@ -62,9 +62,9 @@ For the Visual Cortex Task, the following parts are also needed (in addition to 
 
 The structure of the box also requires 3D printed parts. Please print them using the printer that we have in the lab.
 
-In order to print these parts there is some pre-requisite software that needs to be installed. These are:
-
 #### Pre-Requisite Software
+
+In order to print these parts there is some pre-requisite software that needs to be installed. These are:
 
 | Software Name              | Download Link                                                                      | Steps                                                                                                                                                                                                                                                                                                     |
 |----------------------------|------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
