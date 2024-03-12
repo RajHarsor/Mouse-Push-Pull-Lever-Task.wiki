@@ -64,10 +64,13 @@ The structure of the box also requires 3D printed parts. Please print them using
 
 In order to print these parts there is some pre-requisite software that needs to be installed. These are:
 
+#### Pre-Requisite Software
+
 | Software Name              | Download Link                                                                      | Steps                                                                                                                                                                                                                                                                                                     |
 |----------------------------|------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | PrusaSlicer                | https://www.prusa3d.com/prusaslicer/                                               | 1. Go to the link and download the software using the correct installer  2. Once downloaded, open the program  3. Open up your STL files here to slice them and export them as GCODE files for 3D printing  4. The GCODE file goes onto an SD card which is then plugged into the 3D printer for printing |
 | AutoDesk Fusion (*Optional*) | https://www.autodesk.com/products/fusion-360/overview?term=1-YEAR&tab=subscription | Please note this is only if you want to edit the files before printing them. It is highly recommended you sign up for the student/teacher package as you will get full access to the software for free                                                                                                    ||
+#### The Parts
 
 The 3D printed parts are as follows:
 
