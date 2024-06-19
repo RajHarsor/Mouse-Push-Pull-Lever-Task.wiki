@@ -20,6 +20,11 @@ In Task Design A, there are two phases. Phase 1 follows the same rules and descr
 
 </div>
 
+## Editing the Task Variables
+
+Please note that every time that you want to change the task variables, you will need to recompile the Arduino code and upload it to the Arduino.
+
+
 ## Starting the Task
 
 ### Pre-Check + Testing

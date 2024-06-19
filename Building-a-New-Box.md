@@ -70,6 +70,10 @@ If you're trying to build a visual cortex + sound cue evoked task box, a good ex
 
 ## Building the Circuit
 
-To see what parts are necessary when assembling the circuit, please refer to the Fritzing Circuit diagram which can be found here: 
+To see what parts are necessary when assembling the circuit, please refer to the Fritzing Circuit diagram which can be found [here](https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/blob/main/Circuit/BehavioralBoxSchematic_Final.fzz).
 
 You will need Fritzing downloaded in order to see the diagram/make changes.
+
+## Upload the Code
+
+The code for the behavior box can be found [here](https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/tree/main/Behavioral%20Code/Working%20Code). Upload the code to the appropriate Teensy boards using the Arduino IDE.
