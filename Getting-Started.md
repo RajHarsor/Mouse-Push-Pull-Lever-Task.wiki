@@ -16,7 +16,7 @@ In Task Design A, the mouse is expected to hold the lever in the rest phase for 
 
 ![Behavior Design Task Design B](https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/assets/121781270/5f3a2715-52af-4dbb-87ff-80f91199754e)
 
-In Task Design A, there are two phases. Phase 1 follows the same rules and description as Task Design A. In phase two, there are two different stimuli that mice have to distinguish which cues their movement. A vertical bar of light on the light array indicates that the mouse must perform a push to be rewarded, while a horizontal bar of light on the light array indicates that the mouse must perfrom a pull to be rewarded.
+In Task Design A, there are two phases. Phase 1 follows the same rules and description as Task Design A. In phase two, there are two different stimuli that mice have to distinguish which cues their movement. A vertical bar of light on the light array indicates that the mouse must perform a push to be rewarded, while a horizontal bar of light on the light array indicates that the mouse must perform a pull to be rewarded.
 
 </div>
 
