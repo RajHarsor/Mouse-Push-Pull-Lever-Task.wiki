@@ -189,6 +189,9 @@ void writePins(int pin) // Function to set all pins to low at the beginning of e
 ```
 
 ### Behavior Code
+The behavior code that goes on the behavior teensy can be found [here](https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/tree/main/Behavioral%20Code/Working%20Code). The main code that is compiled and uploaded is the .ino file. The other files are libraries and dependencies that are used in the main code.
+
+#### Walking Through the Code
 TODO: Add the behavior code walkthrough
 
 
