@@ -188,6 +188,9 @@ void writePins(int pin) // Function to set all pins to low at the beginning of e
 }
 ```
 
+### Behavior Code
+TODO: Add the behavior code walkthrough
+
 
 
 

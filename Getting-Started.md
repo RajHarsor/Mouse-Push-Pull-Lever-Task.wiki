@@ -113,9 +113,12 @@ case 3:
 
 In the lab we have two different light arrays. A Treedix light array and a NeoPixel light array. These light arrays have different configurations due to their sizes. When uploading code, you need to make sure the correct configuration boolean is set, otherwise, the light array will look weird when the task is running.
 
-To change the light array configuration, you will need to navigate to the "light_array.cpp" file and find the following block of code:
+To change the light array configuration, you will need to navigate to the "light_configs.cpp" file and find the following lines of code:
 
 ```cpp
+bool lightTreedixLEDs = true;
+```
+If it is a Treedix light array, set the boolean to true. If it is a NeoPixel light array, set the boolean to false.
 
 ## Starting the Task
 
