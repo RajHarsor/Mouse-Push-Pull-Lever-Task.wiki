@@ -189,11 +189,13 @@ void writePins(int pin) // Function to set all pins to low at the beginning of e
 ```
 
 ### Behavior Code
-The behavior code that goes on the behavior teensy can be found [here](https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/tree/main/Behavioral%20Code/Working%20Code). The main code that is compiled and uploaded is the .ino file. The other files are libraries and dependencies that are used in the main code.
+The behavior code that goes on the behavior teensy can be found [here](https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/tree/main/Behavioral%20Code/Working%20Code/Arduino%20IDE%20Versions/BehaviorCode). The main code that is compiled and uploaded is the .ino file. The other files are libraries and dependencies that are used in the main code.
 
 #### Walking Through the Code
 TODO: Add the behavior code walkthrough
 
+### The Two-Photon Coordinate + Behavior Code
 
+The two-photon rig behavioral codes are pretty much the same as the main codes with a couple added "digitalHigh" and "digitalLow" functions to serve as reporter lines for the DAQ/ScanImage dataRecorded. An old version of the code that I used for the two-photon rig can be found [here](https://github.com/RajHarsor/Mouse-Push-Pull-Lever-Task/tree/main/Behavioral%20Code/Working%20Code/Arduino%20IDE%20Versions/RigBehaviorBoxCode). I highly recommend refactoring this code using the other codes listed above as reference.
 
 

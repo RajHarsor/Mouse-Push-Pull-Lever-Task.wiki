@@ -120,6 +120,7 @@ bool lightTreedixLEDs = true;
 ```
 If it is a Treedix light array, set the boolean to true. If it is a NeoPixel light array, set the boolean to false.
 
+
 ## Starting the Task
 
 ### Pre-Check + Testing
